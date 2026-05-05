@@ -1,0 +1,12 @@
+{
+  "name": "student-results",
+  "version": "1.0.0",
+  "description": "Minimal Node.js server serving student results and static page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
